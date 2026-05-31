@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+dist
+.env*.local
+data/storage.json
+npm-debug.log*
+
+.vercel
+work/
+outputs/*.zip
